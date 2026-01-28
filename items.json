@@ -1,0 +1,128 @@
+{
+    "item_0": {
+        "key": "pivska-daska-950-g",
+        "name": "Pivska daska 950 g",
+        "img": "https://imageproxy.wolt.com/assets/695396d323b40dc5d045d877",
+        "desc": ""
+    },
+    "item_1": {
+        "key": "rostilj-mix-900-g",
+        "name": "Roštilj mix 900 g",
+        "img": "https://imageproxy.wolt.com/assets/6953977b5d2b0d2b71876fc6",
+        "desc": ""
+    },
+    "item_2": {
+        "key": "svinjski-file-450-g",
+        "name": "Svinjski file 450 g",
+        "img": "https://imageproxy.wolt.com/assets/695397d323b40dc5d045d8bf",
+        "desc": ""
+    },
+    "item_3": {
+        "key": "topla-daska-400-g",
+        "name": "Topla daska 400 g",
+        "img": "https://imageproxy.wolt.com/assets/695397185d2b0d2b71876fac",
+        "desc": ""
+    },
+    "item_4": {
+        "key": "matinee-predjelo-450g",
+        "name": "Matinee Predjelo 450g",
+        "img": "https://imageproxy.wolt.com/assets/6970fce331c080cd8a6ee835",
+        "desc": ""
+    },
+    "item_5": {
+        "key": "pica-capricciosa-32-cm",
+        "name": "Pica Capricciosa 32 cm",
+        "img": "https://imageproxy.wolt.com/assets/695398755d2b0d2b71877000",
+        "desc": ""
+    },
+    "item_6": {
+        "key": "pica-peperoni-32-cm",
+        "name": "Pica Peperoni 32 cm",
+        "img": "https://imageproxy.wolt.com/assets/6953988b5d2b0d2b71877002",
+        "desc": ""
+    },
+    "item_7": {
+        "key": "pica-matinee-32-cm",
+        "name": "Pica Matinee 32 cm",
+        "img": "https://imageproxy.wolt.com/assets/695398b35d2b0d2b7187700b",
+        "desc": ""
+    },
+    "item_8": {
+        "key": "pica-margherita-32-cm",
+        "name": "Pica Margherita 32 cm",
+        "img": "https://imageproxy.wolt.com/assets/6970fd7031c080cd8a6ee852",
+        "desc": ""
+    },
+    "item_9": {
+        "key": "pica-prosciutto",
+        "name": "Pica Prosciutto",
+        "img": "https://imageproxy.wolt.com/assets/695399645d2b0d2b71877094",
+        "desc": ""
+    },
+    "item_10": {
+        "key": "gyros-porcija",
+        "name": "Gyros porcija",
+        "img": "https://imageproxy.wolt.com/assets/6970fab431c080cd8a6ee79c",
+        "desc": ""
+    },
+    "item_11": {
+        "key": "gyros-pita",
+        "name": "Gyros pita",
+        "img": "https://imageproxy.wolt.com/assets/6970fa3d12e828789bc5a242",
+        "desc": ""
+    },
+    "item_12": {
+        "key": "gyros-wrap",
+        "name": "Gyros wrap",
+        "img": "https://imageproxy.wolt.com/assets/6970fa9731c080cd8a6ee798",
+        "desc": ""
+    },
+    "item_13": {
+        "key": "matine-burger",
+        "name": "Matine burger",
+        "img": "https://imageproxy.wolt.com/assets/6970fde912e828789bc5a312",
+        "desc": ""
+    },
+    "item_14": {
+        "key": "burger",
+        "name": "Burger",
+        "img": "https://imageproxy.wolt.com/assets/6970fb1212e828789bc5a27a",
+        "desc": ""
+    },
+    "item_15": {
+        "key": "chicken-nuggets-8kom",
+        "name": "Chicken nuggets 8kom",
+        "img": "https://imageproxy.wolt.com/assets/696a2b6cf19647a6f19cd112",
+        "desc": ""
+    },
+    "item_16": {
+        "key": "chicken-nuggets-5kom",
+        "name": "Chicken nuggets 5kom",
+        "img": "https://imageproxy.wolt.com/assets/696a2b6af19647a6f19cd111",
+        "desc": ""
+    },
+    "item_17": {
+        "key": "pileci-prstici-550-g",
+        "name": "Pileći prstići 550 g",
+        "img": "https://imageproxy.wolt.com/assets/695397b923b40dc5d045d8b7",
+        "desc": ""
+    },
+    "item_18": {
+        "key": "pileca-krilca-500-g",
+        "name": "Pileća krilca 500 g",
+        "img": "https://imageproxy.wolt.com/assets/695397a15d2b0d2b71876fcf",
+        "desc": ""
+    },
+    "item_19": {
+        "key": "pileca-daska-950-g",
+        "name": "Pileća daska 950 g",
+        "img": "https://imageproxy.wolt.com/assets/6953974b5d2b0d2b71876fb8",
+        "desc": ""
+    },
+    "item_20": {
+        "key": "kranci-burger-500-g",
+        "name": "Kranci burger 500 g",
+        "img": "https://imageproxy.wolt.com/assets/6953984c5d2b0d2b71876ff2",
+        "desc": ""
+    }
+}

@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MATINEE PUB | Pivo, daska & hrana u centru Niša</title>
+    <meta name="description"
+        content="Matinee Pub - pivske i roštilj daske, pizze, gyros, burgeri i pub klopa uz dobro pivo i atmosferu.">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/avif" href="matinee-pub.logo.avif">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="main-header">
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="matinee-pub.logo.avif" alt="Matinee Pub Logo">
+            </a>
+
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#hero">Početna</a></li>
+                    <li><a href="#menu">Meni</a></li>
+                    <li><a href="#delivery">Dostava</a></li>
+                    <li><a href="#featured">Izdvojeno</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero fade-in" id="hero">
+        <div class="container">
+            <h1>PUB ATMOSFERA<br>I DASKA ZA DELJENJE</h1>
+            <p>Pivske i roštilj daske, burgeri, gyros i pizze – savršeno uz večernje druženje i muziku.</p>
+            <a href="#menu" class="btn">Pogledaj Meni</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu fade-in" id="menu">
+        <div class="container">
+            <h2>Naš Meni</h2>
+
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">Sve</button>
+                <button class="filter-btn" data-filter="daske">Daske</button>
+                <button class="filter-btn" data-filter="pizza">Pice</button>
+                <button class="filter-btn" data-filter="gyros">Gyros</button>
+                <button class="filter-btn" data-filter="burgeri">Burgeri</button>
+                <button class="filter-btn" data-filter="piletina">Piletina & zalogaji</button>
+            </div>
+
+            <div class="menu-grid" id="menu-grid">
+                <!-- Daske -->
+                <div class="menu-card" data-category="daske">
+                    <img src="img/pivska-daska-950-g.webp" alt="Pivska daska 950 g" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pivska daska 950 g</h3>
+                        <p class="menu-desc">Mix kobasica, prženica, sira i grickalica uz koje se pivo pije duže.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="daske">
+                    <img src="img/rostilj-mix-900-g.webp" alt="Roštilj mix 900 g" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Roštilj mix 900 g</h3>
+                        <p class="menu-desc">Kombinacija mesa sa roštilja za deljenje u društvu.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="daske">
+                    <img src="img/pileca-daska-950-g.webp" alt="Pileća daska 950 g" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pileća daska 950 g</h3>
+                        <p class="menu-desc">Puno pilećih specijaliteta – idealno uz više čaša piva.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="daske">
+                    <img src="img/topla-daska-400-g.webp" alt="Topla daska 400 g" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Topla daska 400 g</h3>
+                        <p class="menu-desc">Manja, ali bogata daska sa toplim zalogajima.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="daske">
+                    <img src="img/svinjski-file-450-g.webp" alt="Svinjski file 450 g" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Svinjski file 450 g</h3>
+                        <p class="menu-desc">Sočan file serviran u pub stilu, uz prilog.</p>
+                    </div>
+                </div>
+
+                <!-- Pizze -->
+                <div class="menu-card" data-category="pizza">
+                    <img src="img/pica-margherita-32-cm.webp" alt="Pica Margherita 32 cm" class="menu-img"
+                        loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pica Margherita 32 cm</h3>
+                        <p class="menu-desc">Klasična pub pica – sos, sir i bosiljak.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="pizza">
+                    <img src="img/pica-capricciosa-32-cm.webp" alt="Pica Capricciosa 32 cm" class="menu-img"
+                        loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pica Capricciosa 32 cm</h3>
+                        <p class="menu-desc">Šunka, pečurke i sir – klasik koji svi vole.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="pizza">
+                    <img src="img/pica-peperoni-32-cm.webp" alt="Pica Peperoni 32 cm" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pica Peperoni 32 cm</h3>
+                        <p class="menu-desc">Pica sa obiljem pikantnog peperonija.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="pizza">
+                    <img src="img/pica-matinee-32-cm.webp" alt="Pica Matinee 32 cm" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pica Matinee 32 cm</h3>
+                        <p class="menu-desc">Kućna pica sa sastojcima po kojima je Matinee prepoznatljiv.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="pizza">
+                    <img src="img/pica-prosciutto.webp" alt="Pica Prosciutto" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pica Prosciutto</h3>
+                        <p class="menu-desc">Tanka pica sa pršutom i rukolom.</p>
+                    </div>
+                </div>
+
+                <!-- Gyros -->
+                <div class="menu-card" data-category="gyros">
+                    <img src="img/gyros-porcija.webp" alt="Gyros porcija" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Gyros porcija</h3>
+                        <p class="menu-desc">Gyros meso sa prilozima u tanjiru – ozbiljan pub obrok.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="gyros">
+                    <img src="img/gyros-pita.webp" alt="Gyros pita" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Gyros pita</h3>
+                        <p class="menu-desc">Gyros umotan u toplu pitu, savršen uz pivo.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="gyros">
+                    <img src="img/gyros-wrap.webp" alt="Gyros wrap" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Gyros wrap</h3>
+                        <p class="menu-desc">Gyros u tortilji za one koji vole wrap format.</p>
+                    </div>
+                </div>
+
+                <!-- Burgeri -->
+                <div class="menu-card" data-category="burgeri">
+                    <img src="img/matine-burger.webp" alt="Matine burger" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Matine burger</h3>
+                        <p class="menu-desc">Pub burger sa sočnim mesom i bogatim nadevom.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="burgeri">
+                    <img src="img/burger.webp" alt="Burger" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Burger</h3>
+                        <p class="menu-desc">Klasičan burger, jednostavan i ukusan.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="burgeri">
+                    <img src="img/kranci-burger-500-g.webp" alt="Kranci burger 500 g" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Kranci burger 500 g</h3>
+                        <p class="menu-desc">Veliki burger za ozbiljnu glad.</p>
+                    </div>
+                </div>
+
+                <!-- Piletina & zalogaji -->
+                <div class="menu-card" data-category="piletina">
+                    <img src="img/chicken-nuggets-5kom.webp" alt="Chicken nuggets 5 kom" class="menu-img"
+                        loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Chicken nuggets 5 kom</h3>
+                        <p class="menu-desc">Manja porcija nuggetsa uz sos.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="piletina">
+                    <img src="img/chicken-nuggets-8kom.webp" alt="Chicken nuggets 8 kom" class="menu-img"
+                        loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Chicken nuggets 8 kom</h3>
+                        <p class="menu-desc">Veća porcija nuggetsa za deljenje ili solo uživanje.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="piletina">
+                    <img src="img/pileci-prstici-550-g.webp" alt="Pileći prstići 550 g" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pileći prstići 550 g</h3>
+                        <p class="menu-desc">Hrskavi pileći prstići, odlični uz pivo.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="piletina">
+                    <img src="img/pileca-krilca-500-g.webp" alt="Pileća krilca 500 g" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pileća krilca 500 g</h3>
+                        <p class="menu-desc">Začinjena krilca koja traže još jedno piće.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery Section -->
+    <section class="delivery fade-in" id="delivery">
+        <div class="container">
+            <h2>Naručite Dostavu</h2>
+            <p>Matinee Pub klopa stiže i kada ostajete kod kuće uz serije i utakmice.</p>
+            <div class="delivery-grid">
+                <a href="https://wolt.com/sr/srb/nis/restaurant/matinee-pub" target="_blank"
+                    class="btn-delivery wolt-bg">
+                    <i class="fas fa-motorcycle"></i> Naruči na Wolt-u
+                </a>
+                <a href="https://glovoapp.com/bs/rs/nis/stores/matine-pub-nis" target="_blank"
+                    class="btn-delivery glovo-bg">
+                    <i class="fas fa-bicycle"></i> Naruči na Glovo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Section (simplified) -->
+    <section class="featured fade-in" id="featured">
+        <div class="container">
+            <h2>Izdvojeno iz Ponude</h2>
+            <div class="featured-grid">
+                <div class="featured-card">
+                    <img src="img/pivska-daska-950-g.webp" alt="Pivska daska" class="featured-img">
+                    <div class="featured-content">
+                        <h3>Pivska daska</h3>
+                        <p>Velika daska za deljenje – idealna uz dugo sedenje i više krigli piva.</p>
+                        <a href="#menu" class="btn">Vidi u meniju</a>
+                    </div>
+                </div>
+                <div class="featured-card">
+                    <img src="img/matine-burger.webp" alt="Matine burger" class="featured-img">
+                    <div class="featured-content">
+                        <h3>Matine burger</h3>
+                        <p>Pub burger koji se savršeno slaže sa craft i točenim pivima.</p>
+                        <a href="#menu" class="btn">Poruči</a>
+                    </div>
+                </div>
+                <div class="featured-card">
+                    <img src="img/pica-matinee-32-cm.webp" alt="Pica Matinee" class="featured-img">
+                    <div class="featured-content">
+                        <h3>Pica Matinee</h3>
+                        <p>Kućna pizza za ekipu – tanak kor, bogat nadev, odlična uz društvo.</p>
+                        <a href="#menu" class="btn">Probaj</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact fade-in" id="contact">
+        <div class="container">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Kontakt & Lokacija</h2>
+                    <p style="margin-bottom: 3rem;">Matinee Pub u samom centru Niša – mesto za pivo, hranu i dobar provod.</p>
+
+                    <div>
+                        <h3>Adresa</h3>
+                        <p>Kneginje Ljubice 11, Niš 18000</p>
+                    </div>
+
+                    <div>
+                        <h3>Telefon</h3>
+                        <p><a href="tel:0654615060" style="color: inherit; text-decoration: none;">065 461 5060</a></p>
+                    </div>
+
+                    <div>
+                        <h3>Radno Vreme</h3>
+                        <p>Svaki dan: 09:00 – 01:00</p>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2902.8!2d21.8881531!3d43.3206580!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4755b10034fb4cbf%3A0x2308a9d1f530783!2sMatinee%20Pub!5e0!3m2!1sen!2srs!4v1700000000005"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#" class="logo">
+                        <img src="matinee-pub.logo.avif" alt="Matinee Pub Logo">
+                    </a>
+                    <p style="margin-top: 1.5rem;">Pub atmosfera, dobra muzika i klopa koja prati svako piće.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/matinee_nis/" target="_blank"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/p/Matinee-Bar-100039321776355/" target="_blank"><i
+                                class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Navigacija</h3>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Početna</a></li>
+                        <li><a href="#menu">Meni</a></li>
+                        <li><a href="#featured">Izdvojeno</a></li>
+                        <li><a href="#contact">Kontakt</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Dostava</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://wolt.com/sr/srb/nis/restaurant/matinee-pub" target="_blank">Wolt</a></li>
+                        <li><a href="https://glovoapp.com/bs/rs/nis/stores/matine-pub-nis" target="_blank">Glovo</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="text-align: center; color: #444; font-size: 13px; margin-top: 3rem;">
+                &copy; 2026 MATINEE PUB. Sva prava zadržana.<br>
+                <div style="margin-top: 10px; opacity: 0.8;">
+                    Napravio <a href="https://amplifybusiness.pro" target="_blank"
+                        style="color: inherit; text-decoration: none;">amplifybusiness.pro</a> <br>
+                    Instagram: <a href="https://www.instagram.com/pojacajbiznis" target="_blank"
+                        style="color: inherit; text-decoration: none;">instagram.com/pojacajbiznis</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Sticky Header
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Menu
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu').querySelector('ul');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            hamburger.querySelector('i').classList.toggle('fa-bars');
+            hamburger.querySelector('i').classList.toggle('fa-times');
+            document.getElementById('main-header').classList.toggle('menu-active');
+        });
+
+        // Close menu on link click
+        navMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                hamburger.querySelector('i').classList.add('fa-bars');
+                hamburger.querySelector('i').classList.remove('fa-times');
+                document.getElementById('main-header').classList.remove('menu-active');
+            });
+        });
+
+        // Filtering
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const menuItems = document.querySelectorAll('.menu-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const filter = btn.dataset.filter;
+
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                menuItems.forEach(item => {
+                    if (filter === 'all' || item.dataset.category === filter) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('appear');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(sec => observer.observe(sec));
+    </script>
+</body>
+
+</html>
+

@@ -1,0 +1,21 @@
+{
+    "url": "https://www.google.com/maps/place/Matinee+Pub/@43.320658,21.8881531,17z/data=!3m1!4b1!4m6!3m5!1s0x4755b10034fb4cbf:0x2308a9d1f530783!8m2!3d43.320658!4d21.890728!16s%2Fg%2F11yrh6_jft?entry=ttu&g_ep=EgoyMDI2MDEyMS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "name": "Matinee Pub",
+    "address": "Kneginje Ljubice 11, Niš 18000",
+    "phone": "065 4615060",
+    "email": null,
+    "openingHours": {
+        "Tuesday": "9 AM-1 AM",
+        "Wednesday": "9 AM-1 AM",
+        "Thursday": "9 AM-1 AM",
+        "Friday": "9 AM-1 AM",
+        "Saturday": "9 AM-1 AM",
+        "Sunday": "9 AM-1 AM",
+        "Monday": "9 AM-1 AM"
+    },
+    "wolt": "https://wolt.com/sr/srb/nis/restaurant/matinee-pub",
+    "glovo": "https://glovoapp.com/bs/rs/nis/stores/matine-pub-nis",
+    "mister-d": "",
+    "instagram": "https://www.instagram.com/matinee_nis/",
+    "facebook": "https://www.facebook.com/p/Matinee-Bar-100039321776355/"
+}
